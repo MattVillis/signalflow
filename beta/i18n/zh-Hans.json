@@ -899,6 +899,16 @@
   "SHOW": "显示",
   "Not printed yet": "尚未打印",
   "Changed since printed": "打印后有更改",
+  "FIND": "查找",
+  "Number, device, port, type, loom or stock tag": "编号、设备、端口、类型、线束或资产编号",
+  "NOT SET": "未设置",
+  "CHANGED": "已更改",
+  "PRINTED": "已打印",
+  "Print just this cable's labels": "只打印这条线缆的标签",
+  "No cable matches.": "没有匹配的线缆。",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "other": "已勾选 {k} / {n} 条线缆"
+  },
   "LABELS": "标签",
   "One for each end": "每端各一张",
   "One a loom": "每个线束一张",
@@ -974,7 +984,6 @@
    "other": "{n} 条线缆已有标签"
   },
   "CHANGED SINCE PRINTED": "打印后已更改",
-  "PRINTED": "已打印",
   "+ {n} more": "+ 还有 {n} 张",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "此标签太短，无法绕线缆折成旗形：请使用更长的标签、更细的线缆，或换一种样式。",
   "This label is shorter than once round the cable.": "此标签的长度不够绕线缆一圈。",
@@ -1113,7 +1122,6 @@
    "other": "按接头填写 {n} 个空类型"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "在此填写线缆类型和长度，或在图纸上选择线缆",
-  "CHANGED": "已更改",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "表头、线缆类型、信号和分类名称：作用于此处、CSV 和可打印清单。名称和端口保持不变。",
   "Copy this switch": "复制此交换机配置",
   ".txt — this switch": ".txt — 此交换机",
@@ -1778,7 +1786,6 @@
   "cable type\u0004FLAG": "旗标",
   "ROUTED": "手动走线",
   "DIRECT": "直连",
-  "NOT SET": "未设置",
   "switch port\u0004spare": "空闲",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "other": "{n} 台无功率数据"

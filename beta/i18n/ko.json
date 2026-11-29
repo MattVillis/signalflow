@@ -899,6 +899,16 @@
   "SHOW": "표시",
   "Not printed yet": "미인쇄",
   "Changed since printed": "인쇄 후 변경됨",
+  "FIND": "검색",
+  "Number, device, port, type, loom or stock tag": "번호, 장비, 포트, 종류, 케이블 묶음, 자산 번호",
+  "NOT SET": "미설정",
+  "CHANGED": "변경됨",
+  "PRINTED": "인쇄됨",
+  "Print just this cable's labels": "이 케이블의 라벨만 인쇄",
+  "No cable matches.": "일치하는 케이블이 없습니다.",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "other": "케이블 {n}개 중 {k}개 선택"
+  },
   "LABELS": "라벨 수",
   "One for each end": "양 끝에 하나씩",
   "One a loom": "묶음당 하나",
@@ -974,7 +984,6 @@
    "other": "케이블 {n}개는 이미 라벨이 있습니다"
   },
   "CHANGED SINCE PRINTED": "인쇄 후 변경됨",
-  "PRINTED": "인쇄됨",
   "+ {n} more": "+ {n}장 더",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "이 라벨은 너무 짧아 케이블에 감아 플래그로 만들 수 없습니다. 더 긴 라벨이나 더 가는 케이블을 쓰거나 다른 레이아웃을 고르세요.",
   "This label is shorter than once round the cable.": "이 라벨은 케이블 한 바퀴보다 짧습니다.",
@@ -1113,7 +1122,6 @@
    "other": "커넥터로 빈 종류 {n}개 채우기"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "여기서 케이블 종류와 길이를 입력하거나 시트에서 케이블을 선택하세요",
-  "CHANGED": "변경됨",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "제목, 케이블 종류, 신호·카테고리 이름에 적용됩니다(여기, CSV, 인쇄용 목록). 이름과 포트는 그대로 유지됩니다.",
   "Copy this switch": "이 스위치 복사",
   ".txt — this switch": ".txt — 이 스위치",
@@ -1778,7 +1786,6 @@
   "cable type\u0004FLAG": "플래그",
   "ROUTED": "경로 지정",
   "DIRECT": "직결",
-  "NOT SET": "미설정",
   "switch port\u0004spare": "예비",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "other": "전력 정보 없음 {n}대"

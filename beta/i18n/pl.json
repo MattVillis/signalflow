@@ -1037,6 +1037,19 @@
   "SHOW": "POKAŻ",
   "Not printed yet": "Jeszcze niewydrukowane",
   "Changed since printed": "Zmienione po wydruku",
+  "FIND": "SZUKAJ",
+  "Number, device, port, type, loom or stock tag": "Numer, urządzenie, port, typ, wiązka lub nr inw.",
+  "NOT SET": "NIE PODANO",
+  "CHANGED": "ZMIENIONO",
+  "PRINTED": "WYDRUKOWANO",
+  "Print just this cable's labels": "Drukuj etykiety tylko tego kabla",
+  "No cable matches.": "Żaden kabel nie pasuje.",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "one": "Zaznaczono {k} z {n} kabla",
+   "few": "Zaznaczono {k} z {n} kabli",
+   "many": "Zaznaczono {k} z {n} kabli",
+   "other": "Zaznaczono {k} z {n} kabla"
+  },
   "LABELS": "ETYKIETY",
   "One for each end": "Po jednej na koniec",
   "One a loom": "Jedna na wiązkę",
@@ -1124,7 +1137,6 @@
    "other": "{n} kabla ma już etykiety"
   },
   "CHANGED SINCE PRINTED": "ZMIENIONO PO WYDRUKU",
-  "PRINTED": "WYDRUKOWANO",
   "+ {n} more": "+ {n} więcej",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "Ta etykieta jest za krótka, by owinąć ją wokół kabla jako flagę: użyj dłuższej etykiety, cieńszego kabla albo innego układu.",
   "This label is shorter than once round the cable.": "Ta etykieta jest krótsza niż obwód kabla.",
@@ -1284,7 +1296,6 @@
    "other": "Uzupełnij {n} pustego typu według złączy"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "Wpisz tu TYP KABLA i DŁUGOŚĆ albo zaznacz kable na arkuszu",
-  "CHANGED": "ZMIENIONO",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "Nagłówki, typy kabli, nazwy sygnałów i kategorii: tutaj, w CSV i w listach do druku. Nazwy i porty pozostają bez zmian.",
   "Copy this switch": "Kopiuj ten switch",
   ".txt — this switch": ".txt — ten switch",
@@ -2156,7 +2167,6 @@
   "cable type\u0004FLAG": "FLAGA",
   "ROUTED": "TRASOWANY",
   "DIRECT": "BEZPOŚREDNI",
-  "NOT SET": "NIE PODANO",
   "switch port\u0004spare": "wolny",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "one": "{n} BEZ PODANEJ MOCY",

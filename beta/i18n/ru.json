@@ -1037,6 +1037,19 @@
   "SHOW": "ПОКАЗАТЬ",
   "Not printed yet": "Ещё не напечатанные",
   "Changed since printed": "Изменённые после печати",
+  "FIND": "ПОИСК",
+  "Number, device, port, type, loom or stock tag": "Номер, устройство, порт, тип, жгут или инв. №",
+  "NOT SET": "НЕ УКАЗАН",
+  "CHANGED": "ИЗМЕНЕНО",
+  "PRINTED": "НАПЕЧАТАНО",
+  "Print just this cable's labels": "Напечатать этикетки только этого кабеля",
+  "No cable matches.": "Подходящих кабелей нет.",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "one": "Отмечено {k} из {n} кабеля",
+   "few": "Отмечено {k} из {n} кабелей",
+   "many": "Отмечено {k} из {n} кабелей",
+   "other": "Отмечено {k} из {n} кабеля"
+  },
   "LABELS": "ЭТИКЕТКИ",
   "One for each end": "По одной на конец",
   "One a loom": "Одна на жгут",
@@ -1124,7 +1137,6 @@
    "other": "у {n} кабеля уже есть этикетки"
   },
   "CHANGED SINCE PRINTED": "ИЗМЕНЕНО ПОСЛЕ ПЕЧАТИ",
-  "PRINTED": "НАПЕЧАТАНО",
   "+ {n} more": "+ ещё {n}",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "Эта этикетка слишком короткая, чтобы обернуть её вокруг кабеля флажком: возьмите этикетку длиннее, кабель тоньше или другой формат.",
   "This label is shorter than once round the cable.": "Эта этикетка короче одного оборота вокруг кабеля.",
@@ -1284,7 +1296,6 @@
    "other": "Заполнить {n} пустого типа по разъёмам"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "Заполните здесь ТИП КАБЕЛЯ и ДЛИНУ или выделите кабели на листе",
-  "CHANGED": "ИЗМЕНЕНО",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "Заголовки, типы кабелей, названия сигналов и категорий — здесь, в CSV и в списках для печати. Имена и порты остаются как есть.",
   "Copy this switch": "Копировать этот коммутатор",
   ".txt — this switch": ".txt — этот коммутатор",
@@ -2156,7 +2167,6 @@
   "cable type\u0004FLAG": "ФЛАЖОК",
   "ROUTED": "РУЧНОЙ",
   "DIRECT": "АВТО",
-  "NOT SET": "НЕ УКАЗАН",
   "switch port\u0004spare": "свободен",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "one": "{n} БЕЗ ДАННЫХ О МОЩНОСТИ",

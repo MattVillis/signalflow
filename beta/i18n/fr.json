@@ -991,6 +991,18 @@
   "SHOW": "AFFICHER",
   "Not printed yet": "Pas encore imprimés",
   "Changed since printed": "Modifiés depuis l'impression",
+  "FIND": "CHERCHER",
+  "Number, device, port, type, loom or stock tag": "Numéro, appareil, port, type, faisceau ou n° d'inventaire",
+  "NOT SET": "NON RENSEIGNÉ",
+  "CHANGED": "MODIFIÉ",
+  "PRINTED": "IMPRIMÉ",
+  "Print just this cable's labels": "Imprimer seulement les étiquettes de ce câble",
+  "No cable matches.": "Aucun câble ne correspond.",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "one": "{k} sur {n} câble coché",
+   "many": "{k} sur {n} câbles cochés",
+   "other": "{k} sur {n} câbles cochés"
+  },
   "LABELS": "ÉTIQUETTES",
   "One for each end": "Une par extrémité",
   "One a loom": "Une par faisceau",
@@ -1074,7 +1086,6 @@
    "other": "{n} câbles ont déjà leurs étiquettes"
   },
   "CHANGED SINCE PRINTED": "MODIFIÉ DEPUIS L'IMPRESSION",
-  "PRINTED": "IMPRIMÉ",
   "+ {n} more": "+ {n} de plus",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "Cette étiquette est trop courte pour se replier autour du câble en drapeau : prenez une étiquette plus longue ou un câble plus fin, ou un autre type d'étiquette.",
   "This label is shorter than once round the cable.": "Cette étiquette est plus courte qu'un tour de câble.",
@@ -1227,7 +1238,6 @@
    "other": "Remplir {n} types vides d'après leurs connecteurs"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "Remplissez ici TYPE DE CÂBLE et LONGUEUR, ou sélectionnez des câbles sur la feuille",
-  "CHANGED": "MODIFIÉ",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "En-têtes, types de câbles, noms de signaux et de catégories : ici, dans le CSV et dans les listes imprimables. Les noms et les ports restent tels quels.",
   "Copy this switch": "Copier ce switch",
   ".txt — this switch": ".txt — ce switch",
@@ -2030,7 +2040,6 @@
   "cable type\u0004FLAG": "RENVOI",
   "ROUTED": "ROUTÉ",
   "DIRECT": "DIRECT",
-  "NOT SET": "NON RENSEIGNÉ",
   "switch port\u0004spare": "libre",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "one": "{n} SANS PUISSANCE INDIQUÉE",

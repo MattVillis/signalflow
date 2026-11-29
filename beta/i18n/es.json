@@ -991,6 +991,18 @@
   "SHOW": "MOSTRAR",
   "Not printed yet": "Aún sin imprimir",
   "Changed since printed": "Cambiados desde la impresión",
+  "FIND": "BUSCAR",
+  "Number, device, port, type, loom or stock tag": "Número, equipo, puerto, tipo, mazo o n.º de inventario",
+  "NOT SET": "SIN INDICAR",
+  "CHANGED": "CAMBIADO",
+  "PRINTED": "IMPRESO",
+  "Print just this cable's labels": "Imprimir solo las etiquetas de este cable",
+  "No cable matches.": "Ningún cable coincide.",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "one": "{k} de {n} cable marcado",
+   "many": "{k} de {n} cables marcados",
+   "other": "{k} de {n} cables marcados"
+  },
   "LABELS": "ETIQUETAS",
   "One for each end": "Una por extremo",
   "One a loom": "Una por mazo",
@@ -1074,7 +1086,6 @@
    "other": "{n} cables ya tienen sus etiquetas"
   },
   "CHANGED SINCE PRINTED": "CAMBIADO DESDE LA IMPRESIÓN",
-  "PRINTED": "IMPRESO",
   "+ {n} more": "+ {n} más",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "Esta etiqueta es demasiado corta para doblarse alrededor del cable como bandera: usa una etiqueta más larga o un cable más fino, u otro diseño.",
   "This label is shorter than once round the cable.": "Esta etiqueta es más corta que una vuelta al cable.",
@@ -1227,7 +1238,6 @@
    "other": "Rellenar {n} tipos vacíos según sus conectores"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "Rellena aquí TIPO DE CABLE y LONGITUD, o selecciona cables en la hoja",
-  "CHANGED": "CAMBIADO",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "Encabezados, tipos de cable y nombres de señal y de categoría: aquí, en el CSV y en las listas imprimibles. Los nombres y los puertos quedan tal cual.",
   "Copy this switch": "Copiar este switch",
   ".txt — this switch": ".txt — este switch",
@@ -2030,7 +2040,6 @@
   "cable type\u0004FLAG": "BANDERA",
   "ROUTED": "TRAZADO",
   "DIRECT": "DIRECTO",
-  "NOT SET": "SIN INDICAR",
   "switch port\u0004spare": "libre",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "one": "{n} SIN DATO DE POTENCIA",

@@ -899,6 +899,16 @@
   "SHOW": "表示",
   "Not printed yet": "未印刷",
   "Changed since printed": "印刷後に変更あり",
+  "FIND": "検索",
+  "Number, device, port, type, loom or stock tag": "番号・機器・ポート・種別・ケーブル束・資産番号",
+  "NOT SET": "未設定",
+  "CHANGED": "変更あり",
+  "PRINTED": "印刷済み",
+  "Print just this cable's labels": "このケーブルのラベルだけ印刷",
+  "No cable matches.": "一致するケーブルはありません。",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "other": "{n}本中{k}本を選択"
+  },
   "LABELS": "枚数",
   "One for each end": "両端に1枚ずつ",
   "One a loom": "1束に1枚",
@@ -974,7 +984,6 @@
    "other": "ケーブル{n}本はラベル印刷済み"
   },
   "CHANGED SINCE PRINTED": "印刷後に変更あり",
-  "PRINTED": "印刷済み",
   "+ {n} more": "+ ほか{n}枚",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "このラベルは短すぎて、ケーブルに巻いて旗にできません。長いラベルか細いケーブルを使うか、別のレイアウトにしてください。",
   "This label is shorter than once round the cable.": "このラベルはケーブル1周分より短いです。",
@@ -1113,7 +1122,6 @@
    "other": "空の種別 {n} 件をコネクタから入力"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "ここでケーブル種別と長さを入力するか、シート上でケーブルを選択してください",
-  "CHANGED": "変更あり",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "見出し、ケーブルの種類、信号名、カテゴリ名に適用されます（ここ、CSV、印刷用リスト）。名前とポートはそのままです。",
   "Copy this switch": "このスイッチをコピー",
   ".txt — this switch": ".txt — このスイッチ",
@@ -1778,7 +1786,6 @@
   "cable type\u0004FLAG": "フラグ",
   "ROUTED": "経路指定",
   "DIRECT": "直結",
-  "NOT SET": "未設定",
   "switch port\u0004spare": "空き",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "other": "消費電力不明 {n} 台"

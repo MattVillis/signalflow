@@ -945,6 +945,17 @@
   "SHOW": "ZEIGEN",
   "Not printed yet": "Noch nicht gedruckt",
   "Changed since printed": "Seit dem Druck geändert",
+  "FIND": "SUCHEN",
+  "Number, device, port, type, loom or stock tag": "Nummer, Gerät, Port, Typ, Kabelbaum oder Inventar-Nr.",
+  "NOT SET": "NICHT ANGEGEBEN",
+  "CHANGED": "GEÄNDERT",
+  "PRINTED": "GEDRUCKT",
+  "Print just this cable's labels": "Nur die Etiketten dieses Kabels drucken",
+  "No cable matches.": "Kein Kabel passt.",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "one": "{k} von {n} Kabel ausgewählt",
+   "other": "{k} von {n} Kabeln ausgewählt"
+  },
   "LABELS": "ETIKETTEN",
   "One for each end": "Eins pro Ende",
   "One a loom": "Eins pro Kabelbaum",
@@ -1024,7 +1035,6 @@
    "other": "{n} Kabel haben schon ihre Etiketten"
   },
   "CHANGED SINCE PRINTED": "SEIT DEM DRUCK GEÄNDERT",
-  "PRINTED": "GEDRUCKT",
   "+ {n} more": "+ {n} weitere",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "Dieses Etikett ist zu kurz, um es als Fahne um das Kabel zu legen: Nehmen Sie ein längeres Etikett, ein dünneres Kabel oder ein anderes Layout.",
   "This label is shorter than once round the cable.": "Dieses Etikett ist kürzer als einmal um das Kabel.",
@@ -1170,7 +1180,6 @@
    "other": "{n} leere Typen aus den Steckern füllen"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "Tragen Sie hier KABELTYP und LÄNGE ein oder wählen Sie Kabel auf dem Blatt aus",
-  "CHANGED": "GEÄNDERT",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "Überschriften, Kabeltypen, Signal- und Kategorienamen: hier, in der CSV und in den druckbaren Listen. Namen und Ports bleiben unverändert.",
   "Copy this switch": "Diesen Switch kopieren",
   ".txt — this switch": ".txt — dieser Switch",
@@ -1904,7 +1913,6 @@
   "cable type\u0004FLAG": "VERWEIS",
   "ROUTED": "GEROUTET",
   "DIRECT": "DIREKT",
-  "NOT SET": "NICHT ANGEGEBEN",
   "switch port\u0004spare": "frei",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "one": "{n} OHNE LEISTUNGSANGABE",

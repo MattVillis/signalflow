@@ -899,6 +899,16 @@
   "SHOW": "顯示",
   "Not printed yet": "尚未列印",
   "Changed since printed": "列印後有變更",
+  "FIND": "搜尋",
+  "Number, device, port, type, loom or stock tag": "編號、設備、連接埠、類型、線束或資產編號",
+  "NOT SET": "未設定",
+  "CHANGED": "已變更",
+  "PRINTED": "已列印",
+  "Print just this cable's labels": "只列印這條纜線的標籤",
+  "No cable matches.": "沒有相符的纜線。",
+  "{k} of {n} cable ticked|{k} of {n} cables ticked": {
+   "other": "已勾選 {k} / {n} 條纜線"
+  },
   "LABELS": "標籤",
   "One for each end": "每端各一張",
   "One a loom": "每個線束一張",
@@ -974,7 +984,6 @@
    "other": "{n} 條纜線已有標籤"
   },
   "CHANGED SINCE PRINTED": "列印後已變更",
-  "PRINTED": "已列印",
   "+ {n} more": "+ 還有 {n} 張",
   "This label is too short to fold round the cable as a flag: use a longer label or a thinner cable, or another layout.": "此標籤太短，無法繞纜線摺成旗形：請使用更長的標籤、更細的纜線，或改用其他樣式。",
   "This label is shorter than once round the cable.": "此標籤的長度不夠繞纜線一圈。",
@@ -1113,7 +1122,6 @@
    "other": "依接頭填入 {n} 個空白類型"
   },
   "Fill in CABLE TYPE and LENGTH here, or select cables on the sheet": "在此填寫纜線類型與長度，或在圖紙上選取纜線",
-  "CHANGED": "已變更",
   "Headings, cable types, signal and category names: here, in the CSV and in the printable lists. Names and ports stay as they are.": "標題、纜線類型、訊號與類別名稱：適用於此處、CSV 與可列印清單。名稱與連接埠維持原樣。",
   "Copy this switch": "複製此交換器的設定",
   ".txt — this switch": ".txt — 此交換器",
@@ -1778,7 +1786,6 @@
   "cable type\u0004FLAG": "旗標",
   "ROUTED": "自訂路徑",
   "DIRECT": "直連",
-  "NOT SET": "未設定",
   "switch port\u0004spare": "空閒",
   "{n} WITH NO POWER FIGURE|{n} WITH NO POWER FIGURE": {
    "other": "{n} 台無功率資料"
