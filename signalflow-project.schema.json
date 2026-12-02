@@ -43,6 +43,26 @@
         "revDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
         "units": { "const": "ft" },
         "volts": { "type": "number", "minimum": 90, "maximum": 480, "description": "The POWER list's mains voltage (2.2.0); absent = 230." },
+        "numbering": {
+          "type": "object", "required": ["parts"],
+          "description": "How cable numbers are laid out (2.4.0); absent = C001 on each cable's no.",
+          "properties": {
+            "parts": { "type": "array", "maxItems": 6, "items": { "type": "object", "required": ["src"], "properties": {
+              "src": { "enum": ["text", "type", "signal", "sheet", "loom", "rack", "device"] }, "text": { "type": "string", "maxLength": 8 }, "sep": { "enum": ["", ".", "-", "/", " "] } } } },
+            "digits": { "type": "integer", "minimum": 1, "maximum": 6 },
+            "start": { "type": "integer", "minimum": 0, "maximum": 99999 },
+            "sig": { "type": "object", "additionalProperties": { "type": "string", "maxLength": 12 } },
+            "sheets": { "type": "object", "additionalProperties": { "type": "string", "maxLength": 12 }, "description": "The code each sheet prints, by sheet id." },
+            "racks": { "type": "object", "additionalProperties": { "type": "string", "maxLength": 12 }, "description": "The code each rack prints, by rack id." }
+          }
+        },
+        "cableTypes": {
+          "type": "object",
+          "description": "Per cable type (2.4.0), keyed by its name in capitals, letters and digits only: the code a type level prints, the thickness (mm) for flag and wrap labels, the label colour.",
+          "additionalProperties": { "type": "object", "properties": {
+            "name": { "type": "string", "maxLength": 40 }, "code": { "type": "string", "maxLength": 12 },
+            "dia": { "type": "number", "minimum": 0.5, "maximum": 80 }, "color": { "$ref": "#/$defs/color" } } }
+        },
         "page": {
           "oneOf": [
             { "type": "null" },
@@ -191,7 +211,13 @@
         "no": { "type": "integer", "minimum": 1 },
         "cable": { "type": "string", "maxLength": 40 },
         "len": { "type": "number", "exclusiveMinimum": 0, "maximum": 10000, "description": "Metres, whatever meta.units shows." },
-        "loom": { "type": "string", "maxLength": 32, "description": "The loom or multicore it runs in (2.2.0)." }
+        "loom": { "type": "string", "maxLength": 32, "description": "The loom or multicore it runs in (2.2.0)." },
+        "cg": { "type": "string", "description": "Its group in a numbering scheme with levels: the codes, joined by U+001F (2.4.0)." },
+        "cn": { "type": "integer", "minimum": 0, "description": "Its count in that group (2.4.0)." },
+        "asset": { "type": "string", "maxLength": 32, "description": "The stock tag on the cable itself (2.4.0)." },
+        "lbl": { "type": "object", "description": "Its labels as last printed (2.4.0).", "properties": {
+          "s": { "enum": ["code", "name", "both"] }, "a": { "type": "string" }, "b": { "type": "string" }, "c": { "type": "string" },
+          "d": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" } } }
       }
     },
     "note": {
@@ -240,7 +266,7 @@
         },
         "hops": { "enum": ["none", "arc", "gap"] },
         "textCase": { "const": "typed" },
-        "cableLabels": { "const": false },
+        "cableLabels": { "enum": [false, "code", "both"], "description": "Absent = the other end's name; code = the cable's number; both = number and name (2.4.0); false = none." },
         "font": {
           "type": "object",
           "properties": {

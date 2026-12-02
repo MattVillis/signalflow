@@ -169,11 +169,16 @@ reads that pattern, and the app does not re-key a file's ids.</p>
 <tr><td><code>page</code></td><td>object or absent</td><td>The paper. Absent or <code>null</code> = no page frame. See below.</td></tr>
 <tr><td><code>units</code></td><td><code>"ft"</code> or absent</td><td>Shows cable lengths in feet. Lengths are always stored in metres.</td></tr>
 <tr><td><code>volts</code></td><td>number, 90–480, or absent</td><td>The mains voltage the POWER list works its amps out at (2.2.0). Absent = 230.</td></tr>
+<tr><td><code>numbering</code></td><td>object or absent</td><td>How cable numbers are laid out (2.4.0). Absent = <code>C</code> and three digits on each cable's <code>no</code>: C001. See <a href="#numbering">Cable numbers</a> below.</td></tr>
+<tr><td><code>cableTypes</code></td><td>object or absent</td><td>What the project says about each cable type (2.4.0): <code>{&lt;key&gt;: {name, code?, dia?, color?}}</code>. The key is the type's name in capitals with only its letters and digits (<code>12G SDI</code> → <code>12GSDI</code>), so spellings that differ only in spaces and dashes are one type. <code>code</code> is what a cable type level prints (letters and digits, ≤12; default the key); <code>dia</code> the cable's thickness in mm, 0.5–80, for flag and wrap labels; <code>color</code> #RRGGBB, the label stock for that type.</td></tr>
 <tr><td><code>logo</code></td><td>data URL</td><td>A client logo in the title block: PNG, JPEG or SVG as a <code>data:</code> URL. Keep it small: about 520 × 200 pixels is what the app stores.</td></tr>
 <tr><td><code>logoPos</code></td><td><code>"top"</code>, <code>"left"</code>, <code>"right"</code></td><td>Where the logo sits; default top.</td></tr>
 <tr><td><code>logoSize</code></td><td>number, 24–180</td><td>The strip's height (top) or the column's width (left, right), in title-block units. Default 40 for top, 90 for left and right.</td></tr>
 <tr><td><code>logoAlign</code></td><td><code>"start"</code>, <code>"center"</code>, <code>"end"</code></td><td>For a top logo; default center.</td></tr>
 </table>
+<h3 id="numbering">Cable numbers: meta.numbering (2.4.0)</h3>
+<p><code>{parts, digits, start, sig?, sheets?, racks?}</code>. <code>parts</code>, at most 6, in order: <code>{src: "text", text, sep}</code> (fixed text, ≤8 characters) or <code>{src, sep}</code> with <code>src</code> one of the levels <code>"type"</code> (the cable's <code>cable</code>), <code>"signal"</code>, <code>"sheet"</code>, <code>"loom"</code>, <code>"rack"</code> and <code>"device"</code> (the rack and the device at the cable's sending end: the output, else the two-way end, else <code>a</code>). <code>sep</code> is what follows the part: <code>""</code>, <code>"."</code>, <code>"-"</code>, <code>"/"</code> or <code>" "</code>. The count comes last, <code>digits</code> wide (1–6), from <code>start</code> (0–99999, default 1). <code>sig</code> = codes for the signal kinds other than V, F, N, A, C, P; <code>sheets</code> and <code>racks</code> = <code>{id: code}</code>, the code each sheet and rack prints (the app gives one when a level needs it and keeps it).</p>
+<p>With no level, the count is the cable's <code>no</code> (plus <code>start</code> − 1). With levels, a cable carries <code>cg</code>, the codes of its levels when it was numbered joined by the character U+001F, and <code>cn</code>, its count among the cables with those codes; the app gives a cable without them, or whose codes have changed, the next count in its group. <code>no</code> stays on every cable, unique across the project: write it or leave it out as before. A level with no code (a cable in no loom, a device in no rack) leaves its part and separator out. Example: <code>{"parts": [{"src": "type", "sep": "-"}], "digits": 3, "start": 1}</code> numbers 12G-001, 12G-002, HDMI-001…</p>
 <h3>The paper: meta.page</h3>
 <ul>
   <li><b><code>size</code>:</b> <code>"A4"</code>, <code>"A3"</code> or <code>"A2"</code>. <b>A1 and A0</b> are written as
@@ -344,6 +349,9 @@ desks, so that cables on older drawings stay put). A port id on a built-in is no
 <tr><td><code>cable</code></td><td>string, ≤40</td><td>The cable type as ordered: CAT6A, 12G SDI, OM3 LC–LC (2.0.9).</td></tr>
 <tr><td><code>len</code></td><td>number</td><td>Its length in <b>metres</b>, whatever the project shows (2.0.9).</td></tr>
 <tr><td><code>loom</code></td><td>string, ≤32</td><td>The loom or multicore it runs in (2.2.0): cables with the same name are listed together.</td></tr>
+<tr><td><code>cg</code>, <code>cn</code></td><td>string, whole number</td><td>Its group and count in a cable numbering scheme with levels (2.4.0, <a href="#numbering">above</a>). Leave them out: the app works them out.</td></tr>
+<tr><td><code>asset</code></td><td>string, ≤32</td><td>The stock tag on the cable itself (2.4.0).</td></tr>
+<tr><td><code>lbl</code></td><td>object</td><td>Its labels as last printed (2.4.0): <code>{s, a?, b?, c?, d}</code>, <code>s</code> what they said (<code>"code"</code>, <code>"name"</code> or <code>"both"</code>), <code>a</code> / <code>b</code> the text of the label at each end and <code>c</code> of one label for the whole cable, <code>d</code> the day (YYYY-MM-DD). The app compares them with what the labels would say now to show PRINTED or CHANGED.</td></tr>
 </table>
 <h3>A cable to another sheet</h3>
 <p>Store it on the sheet of end <code>a</code>. Give end <code>b</code> the far sheet's id, as in
@@ -406,7 +414,7 @@ drawn.</p>
 <tr><td><code>sig</code></td><td>Line styles that differ from the standard ones: <code>{&lt;key&gt;: {c, dash, w, label}}</code>. A key is a signal kind, a video connector (12G SDI, 6G SDI, 3G SDI, HD SDI, HDMI, DP, DVI) or a group (SPEAKER, RF, DMX, TIMECODE). <code>c</code> is #RRGGBB. <code>dash</code> is an SVG dash pattern such as <code>"6 3"</code>, or <code>""</code>. <code>w</code> is the line width, 0.5–5. <code>label</code> is the legend's name for it.</td></tr>
 <tr><td><code>hops</code></td><td>Where cables cross: <code>"none"</code>, <code>"arc"</code> or <code>"gap"</code>.</td></tr>
 <tr><td><code>textCase</code></td><td><code>"typed"</code> keeps names as written; absent = CAPITALS.</td></tr>
-<tr><td><code>cableLabels</code></td><td><code>false</code> turns off the small labels at each end of a cable (2.0.9).</td></tr>
+<tr><td><code>cableLabels</code></td><td>The small labels at each end of a cable (2.0.9): absent = the other end's device and port; <code>"code"</code> = the cable's number; <code>"both"</code> = the number, then the other end (2.4.0); <code>false</code> = none.</td></tr>
 <tr><td><code>font</code></td><td>The drawing's fonts: <code>{text?, head?}</code>, each <code>{family, src: "free" | "file"}</code>. <code>free</code> names a font on Fontsource. <code>file</code> names one installed on a machine, which other machines will not have.</td></tr>
 </table>
 </section>
@@ -494,6 +502,7 @@ of anything this page leaves unclear.</p>
 <tr><td>4</td><td>2.2.0</td><td>A device's <code>rack.turn</code>, <code>rack.group</code> and <code>rack.post</code>; a cable's <code>loom</code>; <code>meta.volts</code>; <code>phys.poe</code>, <code>mount: "vertical"</code> and a card connector's own place in <code>phys.at</code>; a patch panel's <code>w</code> and <code>x</code> and its <code>"EMPTY"</code> positions. Connectors UK 13A and IEC C5 to C8.</td></tr>
 <tr><td>4</td><td>2.3.0</td><td>A rack's <code>mid</code> and <code>notes</code>; a device's <code>rack.mid</code>; the accessories <code>vent</code> and <code>shelf</code>; a port's <code>module</code>.</td></tr>
 <tr><td>4</td><td>2.3.1</td><td>A device's <code>lagStatic</code>.</td></tr>
+<tr><td>4</td><td>2.4.0</td><td><code>meta.numbering</code> and <code>meta.cableTypes</code>; a cable's <code>cg</code>, <code>cn</code>, <code>asset</code> and <code>lbl</code>; <code>styles.cableLabels</code> <code>"code"</code> and <code>"both"</code>. An older 2.x build keeps all of them through a load and a save (it reads the numbers as C001 from <code>no</code>), except <code>cableLabels</code> <code>"code"</code> and <code>"both"</code>, which it reads and saves as the names.</td></tr>
 </table>
 </section>
 
