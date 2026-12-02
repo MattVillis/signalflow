@@ -257,6 +257,8 @@ reads that pattern, and the app does not re-key a file's ids.</p>
 <tr><td><code>ip</code></td><td>string</td><td>An address on this port, for a device with more than one network port.</td></tr>
 <tr><td><code>module</code></td><td>string ≤24</td><td>(2.3.0) The SFP module in a cage port (connector SFP, SFP+, SFP28, QSFP+ or QSFP28), as typed: an optic such as <code>"10GBASE-LR"</code> or <code>"10G BIDI 1270"</code>, or <code>"DAC"</code>. Each end of a cable has its own.</td></tr>
 <tr><td><code>universe</code>, <code>protocol</code></td><td>digit string, <code>"SACN"</code> / <code>"ART-NET"</code></td><td>A DMX output's universe (no leading zeros): 1–63999, or 0–32767 for Art-Net.</td></tr>
+<tr><td><code>priority</code></td><td>digit string, 0–200</td><td>The sACN priority the port sends its universe at (2.4.1). Absent = 100, the E1.31 default. Read only with <code>protocol</code> <code>"SACN"</code>.</td></tr>
+<tr><td><code>rdm</code></td><td>boolean</td><td><code>true</code>: RDM is on for this DMX port, input or output (2.4.1). Absent = off.</td></tr>
 </table>
 <h3>Connectors, by signal kind</h3>
 <table>
@@ -415,6 +417,7 @@ drawn.</p>
 <tr><td><code>hops</code></td><td>Where cables cross: <code>"none"</code>, <code>"arc"</code> or <code>"gap"</code>.</td></tr>
 <tr><td><code>textCase</code></td><td><code>"typed"</code> keeps names as written; absent = CAPITALS.</td></tr>
 <tr><td><code>cableLabels</code></td><td>The small labels at each end of a cable (2.0.9): absent = the other end's device and port; <code>"code"</code> = the cable's number; <code>"both"</code> = the number, then the other end (2.4.0); <code>false</code> = none.</td></tr>
+<tr><td><code>dmxPrio</code>, <code>dmxRdm</code></td><td><code>false</code> hides a DMX port's sACN priority, or its RDM, on the line under the port (2.4.1). Absent = shown.</td></tr>
 <tr><td><code>font</code></td><td>The drawing's fonts: <code>{text?, head?}</code>, each <code>{family, src: "free" | "file"}</code>. <code>free</code> names a font on Fontsource. <code>file</code> names one installed on a machine, which other machines will not have.</td></tr>
 </table>
 </section>
@@ -503,6 +506,7 @@ of anything this page leaves unclear.</p>
 <tr><td>4</td><td>2.3.0</td><td>A rack's <code>mid</code> and <code>notes</code>; a device's <code>rack.mid</code>; the accessories <code>vent</code> and <code>shelf</code>; a port's <code>module</code>.</td></tr>
 <tr><td>4</td><td>2.3.1</td><td>A device's <code>lagStatic</code>.</td></tr>
 <tr><td>4</td><td>2.4.0</td><td><code>meta.numbering</code> and <code>meta.cableTypes</code>; a cable's <code>cg</code>, <code>cn</code>, <code>asset</code> and <code>lbl</code>; <code>styles.cableLabels</code> <code>"code"</code> and <code>"both"</code>. An older 2.x build keeps all of them through a load and a save (it reads the numbers as C001 from <code>no</code>), except <code>cableLabels</code> <code>"code"</code> and <code>"both"</code>, which it reads and saves as the names.</td></tr>
+<tr><td>4</td><td>2.4.1</td><td>A DMX port's <code>priority</code> and <code>rdm</code>; <code>styles.dmxPrio</code> and <code>styles.dmxRdm</code>. An older 2.x build keeps the port keys through a load and a save (it draws neither) and drops the two <code>styles</code> keys.</td></tr>
 </table>
 </section>
 

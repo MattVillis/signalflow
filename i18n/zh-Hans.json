@@ -752,6 +752,11 @@
   "Each end of a cable drawn on the sheet shows the cable's number, small, where it leaves the port: what its label says.": "图纸上每条线缆的两端，在离开端口处用小字显示线缆编号，与其标签上的内容一致。",
   "Each end of a cable drawn on the sheet shows the cable's number and names the other end, its device and port, the way a label at that end would. The name is shortened to fit; the number never is.": "图纸上每条线缆的两端都会显示线缆编号，并像该端的标签那样注明另一端的设备和端口。名称会缩短以适应空间，编号则不会缩短。",
   "Each end of a cable drawn on the sheet names the other end, small, the way a flag does: its device and port. Shortened to fit, and left off where there is no room for one.": "图纸上每条线缆的两端都会像旗标一样，用小字注明另一端的设备和端口。空间不足时缩短，没有空间时省略。",
+  "sACN PRIORITY": "sACN 优先级",
+  "Shown": "显示",
+  "Hidden": "隐藏",
+  "RDM": "RDM",
+  "On the line under a DMX port: the sACN priority you give it (left empty it is the default, 100, and not shown) and RDM where you turn it on. Hidden, they stay set on the ports.": "在 DMX 端口下方的一行：你为它设置的 sACN 优先级（留空即默认值 100，不显示），以及已开启的 RDM。隐藏后，端口上的设置仍会保留。",
   "HEADING FONT": "标题字体",
   "TEXT FONT": "正文字体",
   "The font for {what}": "用于{what}的字体",
@@ -1504,6 +1509,16 @@
   "Give every DMX output a universe, counting up from this one": "从这个值开始，依次为每个 DMX 输出分配域",
   "Number": "编号",
   "Clear": "清除",
+  "Priority of the {n} sACN output|Priority of all {n} sACN outputs": {
+   "other": "全部 {n} 个 sACN 输出的优先级"
+  },
+  "sACN priority, 0 to 200: where two sources send the same universe, the higher priority wins. Empty = 100, the default": "sACN 优先级，0 到 200：两个来源发送同一个域时，优先级高的生效。留空 = 默认值 100",
+  "Give every sACN output this priority (empty = back to 100)": "为每个 sACN 输出设置此优先级（留空 = 恢复为 100）",
+  "No output is sACN yet: pick SACN as its protocol first": "还没有 sACN 输出：请先把协议选为 SACN",
+  "Set": "设置",
+  "RDM on the {n} DMX port|RDM on all {n} DMX ports": {
+   "other": "全部 {n} 个 DMX 端口开启 RDM"
+  },
   "Select for setting VLANs on several ports at once (Shift-click for a range)": "选中后可一次为多个端口设置 VLAN（Shift+点击选择范围）",
   "IP — 10.0.10.21": "IP — 10.0.10.21",
   "Add VLAN + assign": "添加 VLAN 并分配",
@@ -1522,6 +1537,8 @@
   "UNIVERSE": "域",
   "The DMX universe this port sends. Every cable it feeds, through fixture THRUs and splitters, is labelled from it.": "此端口发送的 DMX 域。它馈送的每条线缆，包括经过灯具 THRU 和分配器的线缆，都会据此标注。",
   "SACN or ART-NET for a node fed from the network; none for a console's own DMX output": "由网络馈送的节点选 SACN 或 ART-NET；控台自身的 DMX 输出留空",
+  "PRIORITY": "优先级",
+  "RDM on this DMX port: the console or node can find the fixtures on its line and set them up from there": "在此 DMX 端口开启 RDM：控台或节点可以找到线路上的灯具，并在那里设置它们",
   "Apply name{x}{x2}{x3}{x4}": "应用名称{x}{x2}{x3}{x4}",
   " + hostname / MAC / asset": " + 主机名 / MAC / 资产编号",
   " + IP": " + IP",

@@ -752,6 +752,11 @@
   "Each end of a cable drawn on the sheet shows the cable's number, small, where it leaves the port: what its label says.": "シート上に描いたケーブルの両端の、ポートから出る位置に、ケーブル番号を小さく表示します。ラベルに書かれる内容と同じです。",
   "Each end of a cable drawn on the sheet shows the cable's number and names the other end, its device and port, the way a label at that end would. The name is shortened to fit; the number never is.": "シート上に描いたケーブルの両端に、その端のラベルと同じように、ケーブル番号と相手側の機器・ポートを表示します。名前は収まるように短縮されますが、番号は短縮されません。",
   "Each end of a cable drawn on the sheet names the other end, small, the way a flag does: its device and port. Shortened to fit, and left off where there is no room for one.": "シート上に描いたケーブルの両端に、相手側の機材とポートをフラグと同じように小さく表示します。収まるように短縮し、余地がない場合は省略します。",
+  "sACN PRIORITY": "sACN 優先度",
+  "Shown": "表示",
+  "Hidden": "非表示",
+  "RDM": "RDM",
+  "On the line under a DMX port: the sACN priority you give it (left empty it is the default, 100, and not shown) and RDM where you turn it on. Hidden, they stay set on the ports.": "DMX ポートの下の行に、設定した sACN 優先度（空欄は既定値の 100 で、表示されません）と、オンにした RDM を表示します。非表示にしても、ポートの設定は残ります。",
   "HEADING FONT": "見出しフォント",
   "TEXT FONT": "本文フォント",
   "The font for {what}": "{what}のフォント",
@@ -1504,6 +1509,16 @@
   "Give every DMX output a universe, counting up from this one": "すべてのDMX出力に、この番号から順にユニバースを割り当て",
   "Number": "番号付け",
   "Clear": "クリア",
+  "Priority of the {n} sACN output|Priority of all {n} sACN outputs": {
+   "other": "{n}個の sACN 出力の優先度"
+  },
+  "sACN priority, 0 to 200: where two sources send the same universe, the higher priority wins. Empty = 100, the default": "sACN 優先度（0〜200）：同じユニバースを2つのソースが送るときは、優先度の高い方が使われます。空欄 = 既定値の 100",
+  "Give every sACN output this priority (empty = back to 100)": "すべての sACN 出力にこの優先度を設定（空欄 = 100 に戻す）",
+  "No output is sACN yet: pick SACN as its protocol first": "sACN の出力がまだありません。先にプロトコルで SACN を選んでください",
+  "Set": "設定",
+  "RDM on the {n} DMX port|RDM on all {n} DMX ports": {
+   "other": "{n}個の DMX ポートすべてで RDM"
+  },
   "Select for setting VLANs on several ports at once (Shift-click for a range)": "複数のポートにまとめてVLANを設定するために選択（Shift+クリックで範囲選択）",
   "IP — 10.0.10.21": "IP — 10.0.10.21",
   "Add VLAN + assign": "VLANを追加して割り当て",
@@ -1522,6 +1537,8 @@
   "UNIVERSE": "ユニバース",
   "The DMX universe this port sends. Every cable it feeds, through fixture THRUs and splitters, is labelled from it.": "このポートが送出するDMXユニバースです。灯体のTHRUやスプリッターを経由して、ここから続くすべてのケーブルにこの番号が表示されます。",
   "SACN or ART-NET for a node fed from the network; none for a console's own DMX output": "ネットワークから受けるノードはSACNかART-NET、卓自体のDMX出力はなし",
+  "PRIORITY": "優先度",
+  "RDM on this DMX port: the console or node can find the fixtures on its line and set them up from there": "この DMX ポートで RDM を使う：卓やノードがライン上の灯体を見つけ、そこから設定できます",
   "Apply name{x}{x2}{x3}{x4}": "名前を適用{x}{x2}{x3}{x4}",
   " + hostname / MAC / asset": " + ホスト名 / MAC / 資産番号",
   " + IP": " + IP",

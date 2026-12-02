@@ -752,6 +752,11 @@
   "Each end of a cable drawn on the sheet shows the cable's number, small, where it leaves the port: what its label says.": "圖紙上每條纜線的兩端，會在離開連接埠處以小字顯示纜線編號，與其標籤上的內容相同。",
   "Each end of a cable drawn on the sheet shows the cable's number and names the other end, its device and port, the way a label at that end would. The name is shortened to fit; the number never is.": "圖紙上每條纜線的兩端都會顯示纜線編號，並像該端的標籤一樣標示另一端的裝置與連接埠。名稱會縮短以符合空間，編號則絕不縮短。",
   "Each end of a cable drawn on the sheet names the other end, small, the way a flag does: its device and port. Shortened to fit, and left off where there is no room for one.": "圖紙上每條纜線的兩端都會像旗標一樣，以小字標示另一端的裝置與連接埠。空間不足時縮短，沒有空間時省略。",
+  "sACN PRIORITY": "sACN 優先順序",
+  "Shown": "顯示",
+  "Hidden": "隱藏",
+  "RDM": "RDM",
+  "On the line under a DMX port: the sACN priority you give it (left empty it is the default, 100, and not shown) and RDM where you turn it on. Hidden, they stay set on the ports.": "在 DMX 連接埠下方的一行：你為它設定的 sACN 優先順序（留空即預設值 100，不顯示），以及已開啟的 RDM。隱藏後，連接埠上的設定仍會保留。",
   "HEADING FONT": "標題字型",
   "TEXT FONT": "內文字型",
   "The font for {what}": "用於{what}的字型",
@@ -1504,6 +1509,16 @@
   "Give every DMX output a universe, counting up from this one": "為每個 DMX 輸出指定 Universe，從此值往上遞增",
   "Number": "編號",
   "Clear": "清除",
+  "Priority of the {n} sACN output|Priority of all {n} sACN outputs": {
+   "other": "全部 {n} 個 sACN 輸出的優先順序"
+  },
+  "sACN priority, 0 to 200: where two sources send the same universe, the higher priority wins. Empty = 100, the default": "sACN 優先順序，0 到 200：兩個來源送出同一個 Universe 時，優先順序高的生效。留空 = 預設值 100",
+  "Give every sACN output this priority (empty = back to 100)": "為每個 sACN 輸出設定此優先順序（留空 = 恢復為 100）",
+  "No output is sACN yet: pick SACN as its protocol first": "還沒有 sACN 輸出：請先將協定選為 SACN",
+  "Set": "設定",
+  "RDM on the {n} DMX port|RDM on all {n} DMX ports": {
+   "other": "全部 {n} 個 DMX 連接埠開啟 RDM"
+  },
   "Select for setting VLANs on several ports at once (Shift-click for a range)": "選取以便一次為多個連接埠設定 VLAN（Shift+按一下可選取範圍）",
   "IP — 10.0.10.21": "IP — 10.0.10.21",
   "Add VLAN + assign": "新增 VLAN 並指派",
@@ -1522,6 +1537,8 @@
   "UNIVERSE": "UNIVERSE",
   "The DMX universe this port sends. Every cable it feeds, through fixture THRUs and splitters, is labelled from it.": "此連接埠送出的 DMX Universe。經由燈具 THRU 與分配器，它所饋送的每條纜線都會依此標示。",
   "SACN or ART-NET for a node fed from the network; none for a console's own DMX output": "由網路饋送的節點請選 SACN 或 ART-NET；控台本身的 DMX 輸出則留空",
+  "PRIORITY": "優先順序",
+  "RDM on this DMX port: the console or node can find the fixtures on its line and set them up from there": "在此 DMX 連接埠開啟 RDM：控台或節點可以找到線路上的燈具，並在那裡設定它們",
   "Apply name{x}{x2}{x3}{x4}": "套用名稱{x}{x2}{x3}{x4}",
   " + hostname / MAC / asset": " + 主機名稱 / MAC / 資產編號",
   " + IP": " + IP",
