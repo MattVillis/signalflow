@@ -2500,6 +2500,8 @@
    "many": "СОЗДАНО {n} КАБЕЛЕЙ",
    "other": "СОЗДАНО {n} КАБЕЛЯ"
   },
-  "Replace connection?": "Заменить подключение?"
+  "Replace connection?": "Заменить подключение?",
+  "Built-in symbols updated since this project was saved: {names}": "Встроенные символы, обновлённые после сохранения этого проекта: {names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "Оставлены такими, как их сохранил проект, иначе сдвинулся бы кабель или плата: {names}"
  }
 }

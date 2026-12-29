@@ -2077,6 +2077,8 @@
   "{n} LINK CREATED|{n} LINKS CREATED": {
    "other": "已建立 {n} 條纜線"
   },
-  "Replace connection?": "要取代連接嗎？"
+  "Replace connection?": "要取代連接嗎？",
+  "Built-in symbols updated since this project was saved: {names}": "自本專案儲存以來已更新的內建符號：{names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "為免纜線或卡移位，以下內建符號維持本專案儲存時的樣子：{names}"
  }
 }

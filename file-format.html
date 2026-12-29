@@ -194,7 +194,11 @@ reads that pattern, and the app does not re-key a file's ids.</p>
 <p>A symbol is a kind of device: its name, size and ports. A device on a sheet names its symbol by <code>defId</code>.</p>
 <ul>
   <li><b>Built-in symbols:</b> leave them out. The app supplies its current built-ins by id. A copy in the file replaces the built-in
-    for that project, which freezes it as it was.</li>
+    for that project, which freezes it as it was. The exception is a file the app saved, which carries a copy of every built-in: since
+    2.4.2 a file with copies of 100 built-ins or more is read as one, and each copy gives way to the current built-in unless the project
+    edited it (it has a <code>rev</code>), a device of it without its own <code>override</code> would lose a card it has fitted, or a cable
+    on such a device would land on a missing port or on one of another <code>label</code> or <code>signal</code>. The app then shows a note
+    naming the symbols that draw differently, and any it left as saved.</li>
   <li><b>Your own symbols:</b> must be in the file. A device whose <code>defId</code> is neither built in nor in the file's library is
     dropped when the file opens, with a note saying how many.</li>
 </ul>
@@ -461,7 +465,8 @@ drawn.</p>
 <h2>17. What the app does with a file</h2>
 <h3>When it opens one</h3>
 <ul>
-  <li><b>Built-in symbols:</b> supplied by id, and missing port ids on symbols numbered.</li>
+  <li><b>Built-in symbols:</b> supplied by id, and missing port ids on symbols numbered. Since 2.4.2 a file the app saved takes the
+    current built-ins where that moves no cable or card (<a href="#library">6</a>).</li>
   <li><b>Devices whose symbol is nowhere:</b> dropped, with a note saying how many.</li>
   <li><b>Cables:</b> those whose devices are not where they say are dropped. Missing <code>mode</code> and <code>pts</code> are filled in.</li>
   <li><b>Cable numbers:</b> those given are kept. Cables without one get the next free numbers. Of two cables claiming one number, the
@@ -506,6 +511,8 @@ of anything this page leaves unclear.</p>
 <tr><td>4</td><td>2.3.0</td><td>A rack's <code>mid</code> and <code>notes</code>; a device's <code>rack.mid</code>; the accessories <code>vent</code> and <code>shelf</code>; a port's <code>module</code>.</td></tr>
 <tr><td>4</td><td>2.3.1</td><td>A device's <code>lagStatic</code>.</td></tr>
 <tr><td>4</td><td>2.4.0</td><td><code>meta.numbering</code> and <code>meta.cableTypes</code>; a cable's <code>cg</code>, <code>cn</code>, <code>asset</code> and <code>lbl</code>; <code>styles.cableLabels</code> <code>"code"</code> and <code>"both"</code>. An older 2.x build keeps all of them through a load and a save (it reads the numbers as C001 from <code>no</code>), except <code>cableLabels</code> <code>"code"</code> and <code>"both"</code>, which it reads and saves as the names.</td></tr>
+<tr><td>4</td><td>2.4.2</td><td>No new keys. A file the app saved takes the current built-ins where that moves no cable or card, and
+keeps its own copies where it would (<a href="#library">6</a>).</td></tr>
 <tr><td>4</td><td>2.4.1</td><td>A DMX port's <code>priority</code> and <code>rdm</code>; <code>styles.dmxPrio</code> and <code>styles.dmxRdm</code>. An older 2.x build keeps the port keys through a load and a save (it draws neither) and drops the two <code>styles</code> keys.</td></tr>
 </table>
 </section>

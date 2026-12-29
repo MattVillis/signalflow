@@ -2077,6 +2077,8 @@
   "{n} LINK CREATED|{n} LINKS CREATED": {
    "other": "已创建 {n} 条线缆"
   },
-  "Replace connection?": "替换连接？"
+  "Replace connection?": "替换连接？",
+  "Built-in symbols updated since this project was saved: {names}": "自本项目保存以来已更新的内置符号：{names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "为免线缆或板卡移位，以下内置符号保持本项目保存时的样子：{names}"
  }
 }

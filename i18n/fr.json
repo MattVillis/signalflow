@@ -2359,6 +2359,8 @@
    "many": "{n} CÂBLES CRÉÉS",
    "other": "{n} CÂBLES CRÉÉS"
   },
-  "Replace connection?": "Remplacer la connexion ?"
+  "Replace connection?": "Remplacer la connexion ?",
+  "Built-in symbols updated since this project was saved: {names}": "Symboles intégrés mis à jour depuis l'enregistrement de ce projet : {names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "Laissés tels que le projet les a enregistrés, car un câble ou une carte changerait de place : {names}"
  }
 }

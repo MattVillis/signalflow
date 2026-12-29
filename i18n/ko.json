@@ -2077,6 +2077,8 @@
   "{n} LINK CREATED|{n} LINKS CREATED": {
    "other": "케이블 {n}개 생성됨"
   },
-  "Replace connection?": "연결을 교체할까요?"
+  "Replace connection?": "연결을 교체할까요?",
+  "Built-in symbols updated since this project was saved: {names}": "이 프로젝트를 저장한 뒤 업데이트된 내장 심볼: {names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "케이블이나 카드가 옮겨지므로 프로젝트에 저장된 그대로 둔 내장 심볼: {names}"
  }
 }

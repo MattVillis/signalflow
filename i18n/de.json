@@ -2218,6 +2218,8 @@
    "one": "{n} KABEL ERSTELLT",
    "other": "{n} KABEL ERSTELLT"
   },
-  "Replace connection?": "Verbindung ersetzen?"
+  "Replace connection?": "Verbindung ersetzen?",
+  "Built-in symbols updated since this project was saved: {names}": "Seit dem Speichern dieses Projekts aktualisierte mitgelieferte Symbole: {names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "So belassen, wie das Projekt sie gespeichert hat, weil sich sonst ein Kabel oder eine Karte verschieben würde: {names}"
  }
 }

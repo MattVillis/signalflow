@@ -2077,6 +2077,8 @@
   "{n} LINK CREATED|{n} LINKS CREATED": {
    "other": "ケーブル{n}本を作成"
   },
-  "Replace connection?": "接続を置き換えますか？"
+  "Replace connection?": "接続を置き換えますか？",
+  "Built-in symbols updated since this project was saved: {names}": "このプロジェクトの保存後に更新された標準シンボル：{names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "ケーブルやカードの位置が変わるため、プロジェクト保存時のままにした標準シンボル：{names}"
  }
 }

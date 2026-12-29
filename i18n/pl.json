@@ -2500,6 +2500,8 @@
    "many": "UTWORZONO {n} KABLI",
    "other": "UTWORZONO {n} KABLA"
   },
-  "Replace connection?": "Zastąpić połączenie?"
+  "Replace connection?": "Zastąpić połączenie?",
+  "Built-in symbols updated since this project was saved: {names}": "Symbole wbudowane zaktualizowane od zapisania tego projektu: {names}",
+  "Left as this project saved them, because a cable or card would move: {names}": "Pozostawione tak, jak zapisał je projekt, bo przesunąłby się kabel lub karta: {names}"
  }
 }
